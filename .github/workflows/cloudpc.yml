@@ -1,0 +1,17 @@
+name: Cloud PC
+
+on: workflow_dispatch
+
+jobs:
+  cloudpc:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Update
+        run: sudo apt update
+
+      - name: Install desktop
+        run: sudo apt install xfce4 xfce4-goodies -y
+
+      - name: Install VNC
+        run: sudo apt install tightvncserver -y
